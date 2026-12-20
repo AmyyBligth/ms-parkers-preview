@@ -118,7 +118,14 @@ svg{display:block}
   .notes{border-top:0;border-left:2px solid var(--ink);padding:16px 22px 22px}
   .foot{padding:14px 28px}
 }
+.fl .sheet{visibility:hidden}
 </style>
+<script>
+document.documentElement.className+=' fl';
+(function(){var done=function(){document.documentElement.classList.remove('fl')};
+  if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('900 40px Shoulders'),document.fonts.load('30px Pen')]).then(done,done)}else done();
+  setTimeout(done,1500)})();
+</script>
 </head>
 <body>
 <div class="wall">
